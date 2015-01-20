@@ -3,17 +3,17 @@
 This is a quick reference for all the existing template tags and functions that can be used in themes and plugins building on Book Review Library.
 
 #### Table of contents
-* [get_review_author](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-review-author)
-* [get_genres](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-genres)
-* [get_book_author](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-book-author)
-* [get_reading_level](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-reading-level)
-* [get_subjects](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-subjects)
-* [get_rating_stars](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-rating-stars)
-* [get_rating](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-rating)
-* [get_illustrator](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-illustrator)
-* [get_awards](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-awards)
-* [get_book_series](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-series)
-* [book_reviews_is_option_enabled](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#is-option-enabled)
+* [`get_review_author`](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-review-author)
+* [`get_genres`](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-genres)
+* [`get_book_author`](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-book-author)
+* [`get_reading_level`](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-reading-level)
+* [`get_subjects`](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-subjects)
+* [`get_rating_stars`](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-rating-stars)
+* [`get_rating`](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-rating)
+* [`get_illustrator`](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-illustrator)
+* [`get_awards`](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-awards)
+* [`get_book_series`](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-series)
+* [`book_reviews_is_option_enabled`](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#is-option-enabled)
 
 ## Get Review Author
 returns a formatted list of review authors (comma-separated by default)
