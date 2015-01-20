@@ -3,15 +3,17 @@
 This is a quick reference for all the existing template tags and functions that can be used in themes and plugins building on Book Review Library.
 
 #### Table of contents
-* get_review_author
-* get_genres
-* get_book_author
-* get_reading_level
-* get_subjects
-* get_rating_stars
-* get_rating
-* get_illustrator
-* get_awards
+* [get_review_author}(https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-review-author)
+* [get_genres](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-genres)
+* [get_book_author](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-book-author)
+* [get_reading_level](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-reading-level)
+* [get_subjects](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-subjects)
+* [get_rating_stars](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-rating-stars)
+* [get_rating](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-rating)
+* [get_illustrator](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-illustrator)
+* [get_awards](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-awards)
+* [get_book_series](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-series)
+* [book_reviews_is_option_enabled](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#is-option-enabled)
 
 ## Get Review Author
 returns a formatted list of review authors (comma-separated by default)
@@ -56,7 +58,6 @@ returns a formatted list of book authors (comma-separated by default) with links
 returns a formatted list of reading levels (comma-separated by default) with links to each
 
  * @since 	1.0.0
- *
  * @param 	$before 	string 		string to display before the reading level
  * @param 	$after 		string		string to display after the reading level (comma by default)
  * @param 	$forced 	boolean 	by default, if the item is the last in the list, the `$after` variable doesn't render. If `$forced` is set to `TRUE` it will bypass this and render it anyway (e.g. if passing `$before = '<li>'` / `$after = '</li>'`)
