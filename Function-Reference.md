@@ -3,7 +3,7 @@
 This is a quick reference for all the existing template tags and functions that can be used in themes and plugins building on Book Review Library.
 
 #### Table of contents
-* [get_review_author}(https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-review-author)
+* [get_review_author](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-review-author)
 * [get_genres](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-genres)
 * [get_book_author](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-book-author)
 * [get_reading_level](https://github.com/jazzsequence/book-review-library/wiki/Function-Reference#get-reading-level)
